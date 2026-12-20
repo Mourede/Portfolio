@@ -75,7 +75,7 @@ main { display: block; }
 section {
   max-width: var(--maxw);
   margin: 0 auto;
-  padding: 2.5rem 1.5rem;
+  padding: 4.5rem 1.5rem;
 }
 .section-title {
   font-size: 1.9rem;
@@ -98,7 +98,7 @@ section {
 /* ===== Hero ===== */
 .hero {
   padding-top: 5.5rem;
-  padding-bottom: 2rem;
+  padding-bottom: 4rem;
 }
 .hero-eyebrow {
   color: var(--amber);
@@ -112,7 +112,7 @@ section {
   line-height: 1.05;
   letter-spacing: -0.03em;
   color: var(--navy);
-  margin-bottom: 1.3rem;
+  margin-bottom: 2rem;
 }
 .hero-greeting {
   display: block;
@@ -414,6 +414,18 @@ footer p { font-size: 0.9rem; }
 }
 .logo-chip svg { width: 24px; height: 24px; }
 .logo-chip span { font-weight: 600; font-size: 0.9rem; color: var(--ink); white-space: nowrap; }
+.chip-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px; height: 24px;
+  background: var(--navy);
+  color: #fff !important;
+  border-radius: 5px;
+  font-size: 0.62rem !important;
+  font-weight: 700 !important;
+  flex-shrink: 0;
+}
 @keyframes scroll {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
@@ -443,13 +455,15 @@ footer p { font-size: 0.9rem; }
   display: block;
 }
 /* the ML result chart is near-square — give it its own taller frame */
-.project-media:has(img[src*="airbnb-results"]) {
+.project-media:has(img[src*="airbnb-results"]),
+.project-media:has(img[src*="flow1a"]) {
   aspect-ratio: auto;
   max-height: none;
   background: #fff;
   padding: 1rem 0;
 }
-.project-media img[src*="airbnb-results"] {
+.project-media img[src*="airbnb-results"],
+.project-media img[src*="flow1a"] {
   object-fit: contain;
   max-height: 380px;
   background: #fff;
